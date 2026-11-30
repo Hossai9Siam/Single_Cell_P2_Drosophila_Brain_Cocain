@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.Rproj.user
+
+# Ignore large raw data folders (keep sample_info.csv)
+data/*
+!data/sample_info.csv
+
+# Ignore large Seurat RDS checkpoints (keep small CSV marker tables)
+results/*.rds
+
+# Ignore RStudio temporary files
+.Rproj.user
+.Rhistory
+.RData

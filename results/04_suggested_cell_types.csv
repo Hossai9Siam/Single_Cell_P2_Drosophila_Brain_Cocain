@@ -1,0 +1,44 @@
+cluster,top3,best_match,matched_genes
+0,Hsp67Bc/spab/dati,Central brain A type 1,"spab, dati, pros"
+1,toy/beat-Ic/CG44153,Optic lobe type 1,SoxN
+2,dati/kairos/lncRNA:CR44024,Glutamatergic neurons type 1,"VGlut1, CG32017"
+3,VGlut1/CG34355/lncRNA:CR45312,Glutamatergic neurons type 1,"VGlut1, CG32017"
+4,Proc/Myo81F/Imp,GABAergic neurons type 1,"Gad1, CG14989"
+5,CG11294/Lim3/Gad1,GABAergic neurons type 2,"Lim3, Gad1, CG14989"
+6,spab/Imp/Hsp67Ba,Neuropeptide/cholinergic neurons,"spab, jeb"
+7,Gad1/CG14989/nvy,GABAergic neurons type 1,"Gad1, CG14989"
+8,GstD11/prt/Sol1,Kenyon cells type 1,"ey, Rgk1"
+9,asRNA:CR44107/CG6356/CG9686,Glia type 1,"Obp44a, CG8369"
+10,salr/acj6/SiaT,Central brain A type 2,"beat-IIIc, br"
+11,Pka-C3/CG14340/sosie,Olfactory projection neurons,sosie
+12,CG14340/Drgx/CNMaR,Optic lobe and antennal lobe neurons,"CNMaR, CG42750, SoxN"
+13,CG18598/asRNA:CR45621/DIP-eta,Optic lobe type 2,"CG18598, pdm3"
+14,Galm1/Eaat1/GILT1,Astrocytes,"Eaat1, CG15522"
+15,vvl/Vsx2/pyd,Optic lobe type 2,"vvl, pdm3"
+16,aop/CG42458/sosie,Optic lobe type 3,"aop, CG42458"
+17,DIP-theta/vvl/CG9896,GABAergic neurons type 3,ct
+18,sosie/CG9896/acj6,Olfactory projection neurons,"sosie, acj6, nAChRalpha6"
+19,SP1173/crb/bru2,Kenyon cells type 2,"crb, ey"
+20,Nos/Dll/CG13698,GABAergic and monoaminergic neurons,"Nos, Octbeta1R, CG14989"
+21,lncRNA:CR43126/beat-IIb/Tk,Olfactory projection neurons,acj6
+22,DAT/Vmat/ple,Dopaminergic neurons,"DAT, Vmat, ple"
+23,slp1/CG18598/grn,Central brain B cholinergic neurons,CG31345
+24,pippin/CG5687/CG8837,Unannotated,
+25,CG15394/ort/bi,GABAergic and monoaminergic neurons,Octbeta1R
+26,ple/DAT/Vmat,Dopaminergic neurons,"ple, DAT, Vmat"
+27,CG32532/Optix/Lim1,Mushroom body and ellipsoid body,Nep1
+28,CG16743/wdp/CG7084,Unannotated,
+29,lncRNA:CR45223/CG14322/kn,Olfactory projection neurons,acj6
+30,pyr/lncRNA:CR45223/Grd,Tachykinin/neuropeptidergic neurons,Tk
+31,e/CG42489/CG1537,Glia type 1,CG15201
+32,opa/tim/Fer2,Unannotated,
+33,CG8034/foxo/SIFaR,Glutamatergic neurons type 3,CG8034
+34,Cpr72Ec/CG6870/CG13077,Unannotated,
+35,CG4716/CG10799/CG9689,Unannotated,
+36,ninaA/CG9427/Arr1,Photoreceptor cells,Arr1
+37,Mcm5/Poxn/CG14687,Mushroom body and ellipsoid body,"CG14687, Nep1"
+38,Imp/zfh2/lncRNA:Hsromega,Central brain B cholinergic neurons,Imp
+39,CG13408/tj/inaD,Glutamatergic neurons type 1,VGlut1
+40,Gat/wun2/CG9394,Astrocytes,alrm
+41,CG12910/Dr/CG7191,Mushroom body and ellipsoid body,Nep1
+42,CG32237/CG7900/lncRNA:CR44330,Unannotated,
