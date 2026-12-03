@@ -228,7 +228,8 @@ data/*
 !data/sample_info.csv
 
 # Ignore large Seurat RDS checkpoints (keep small CSV marker tables)
-results/*.rds
+*.rds
+*.RDS
 
 # Ignore RStudio temporary files
 .Rproj.user

@@ -1,0 +1,27 @@
+cluster,female_only,male_only,shared,female_total,male_total,female_stringent_ln1,male_stringent_ln1,suggested_cell_type
+0,457,227,277,734,504,77,39,Unannotated
+1,442,230,236,678,466,47,25,Neuropeptide/cholinergic neurons
+2,279,247,214,493,461,42,16,Olfactory projection neurons
+3,389,199,197,586,396,53,28,Glutamatergic neurons type 1
+4,294,146,151,445,297,41,18,Central brain A type 1
+5,194,232,153,347,385,33,23,GABAergic neurons type 1
+6,179,98,106,285,204,29,18,Neuropeptide/cholinergic neurons
+7,225,151,124,349,275,27,13,GABAergic neurons type 1
+8,153,186,99,252,285,34,17,Glia type 1
+9,138,127,97,235,224,33,17,Olfactory projection neurons
+10,80,138,54,134,192,16,17,GABAergic and monoaminergic neurons
+11,99,79,57,156,136,19,20,Kenyon cells type 1
+12,68,118,57,125,175,14,10,Astrocytes
+13,112,57,24,136,81,12,7,GABAergic neurons type 1
+14,98,22,26,124,48,10,7,Central brain A type 1
+15,47,68,17,64,85,17,10,Astrocytes
+16,62,30,7,69,37,12,12,Kenyon cells type 2
+17,31,46,10,41,56,12,5,Glia type 1
+18,24,57,12,36,69,10,10,Dopaminergic neurons
+19,24,59,10,34,69,8,11,Dopaminergic neurons
+20,10,65,8,18,73,9,16,Unannotated
+21,24,37,13,37,50,8,8,Optic lobe and antennal lobe neurons
+22,6,31,3,9,34,8,11,Unannotated
+23,6,16,3,9,19,4,7,Photoreceptor cells
+24,4,4,3,7,7,6,3,Mushroom body and ellipsoid body
+25,0,0,1,1,1,1,1,Unannotated

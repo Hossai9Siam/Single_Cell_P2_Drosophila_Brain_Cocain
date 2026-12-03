@@ -1,0 +1,9 @@
+sample_id,cells_pre,cells_post,median_feat,median_umi,median_mt
+male_cocaine_R1,10437,10251,675,1179,0.28
+male_cocaine_R2,11124,10824,1195,2821.5,0.25
+male_sucrose_R1,13193,12877,759,1355,0.32
+male_sucrose_R2,11033,10709,786,1402,0.47
+female_cocaine_R1,13072,12831,729,1292,0.16
+female_cocaine_R2,9367,8493,1018,2069,0.7
+female_sucrose_R1,9072,8853,760,1318,0.09
+female_sucrose_R2,11693,11385,795,1447,0.04

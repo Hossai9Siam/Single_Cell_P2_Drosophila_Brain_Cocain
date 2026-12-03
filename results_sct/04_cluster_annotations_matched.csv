@@ -1,0 +1,27 @@
+cluster,top3,suggested_cell_type,matched_markers
+0,Cph/scro/lncRNA:roX2,Unannotated,
+1,prim/spab/Dop2R,Neuropeptide/cholinergic neurons,spab
+2,acj6/scro/SoxN,Olfactory projection neurons,"acj6, nAChRalpha6"
+3,VGlut1/CG31345/Hsp67Ba,Glutamatergic neurons type 1,VGlut1
+4,pros/dati/lncRNA:CR44024,Central brain A type 1,"pros, dati"
+5,Gad1/CG14989/Nplp1,GABAergic neurons type 1,"Gad1, CG14989, CG32017"
+6,spab/bma/jeb,Neuropeptide/cholinergic neurons,"spab, jeb"
+7,CG14989/Gad1/Nos,GABAergic neurons type 1,"CG14989, Gad1"
+8,Obp44a/CG8369/Gs2,Glia type 1,"Obp44a, CG8369, CG15201"
+9,Pka-C3/Jhbp2/CG42458,Olfactory projection neurons,sosie
+10,bi/CG13698/Octbeta1R,GABAergic and monoaminergic neurons,Octbeta1R
+11,GstD11/prt/Sol1,Kenyon cells type 1,"ey, Rgk1"
+12,Galm1/Eaat1/GILT1,Astrocytes,"Eaat1, CG15522"
+13,pros/Gad1/CG14989,GABAergic neurons type 1,"Gad1, CG14989"
+14,pros/dati/CG46301,Central brain A type 1,"pros, dati"
+15,CG16743/CG9394/CG43693,Astrocytes,alrm
+16,crb/bru2/prt,Kenyon cells type 2,"crb, ey, Pka-R2"
+17,Obp44a/CG15201/CG6356,Glia type 1,"Obp44a, CG15201"
+18,ple/Vmat/DAT,Dopaminergic neurons,"ple, Vmat, DAT"
+19,Vmat/DAT/ple,Dopaminergic neurons,"Vmat, DAT, ple"
+20,pippin/CG5687/CG4991,Unannotated,
+21,CG14340/Drgx/CNMaR,Optic lobe and antennal lobe neurons,"CNMaR, CG42750"
+22,Cpr72Ec/CG6870/CG13077,Unannotated,
+23,ninaA/CG9427/boss,Photoreceptor cells,"Arr1, Arr2"
+24,Mcm5/CG14687/Poxn,Mushroom body and ellipsoid body,"CG14687, Nep1"
+25,CG14495/Ect3/CG7342,Unannotated,
